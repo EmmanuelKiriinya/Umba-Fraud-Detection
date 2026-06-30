@@ -1,0 +1,34 @@
+{
+  "LogisticRegression": {
+    "model": "LogisticRegression",
+    "mean_PR_AUC": 0.062340838950074765,
+    "std_PR_AUC": 0.012526448172375502,
+    "mean_ROC_AUC": 0.5939584860352309,
+    "mean_Brier": 0.23946036240444082,
+    "mean_threshold": 0.5978397134150979
+  },
+  "RandomForest": {
+    "model": "RandomForest",
+    "mean_PR_AUC": 0.1622114531151982,
+    "std_PR_AUC": 0.020800714424667674,
+    "mean_ROC_AUC": 0.7890522262976853,
+    "mean_Brier": 0.13015108440160628,
+    "mean_threshold": 0.6128612111642902
+  },
+  "XGBoost": {
+    "model": "XGBoost",
+    "mean_PR_AUC": 0.14460816052236458,
+    "std_PR_AUC": 0.032276147818288116,
+    "mean_ROC_AUC": 0.770568011542394,
+    "mean_Brier": 0.10532430112361908,
+    "mean_threshold": 0.6142145991325378
+  },
+  "LightGBM": {
+    "model": "LightGBM",
+    "mean_PR_AUC": 0.1393942649458051,
+    "std_PR_AUC": 0.0314778011809873,
+    "mean_ROC_AUC": 0.7632257557697504,
+    "mean_Brier": 0.11804256386076502,
+    "mean_threshold": 0.6315690723939886
+  }
+}
