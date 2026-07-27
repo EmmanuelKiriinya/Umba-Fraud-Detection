@@ -1,4 +1,4 @@
-# Umba Fraud Detection — Take-Home Assessment
+# Umba Credit Risk Detection — Take-Home Assessment
 
 ## Project Structure
 
